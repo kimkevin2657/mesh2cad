@@ -1,0 +1,4 @@
+/Users/kevinkim/Documents/thinktank/mesh2cad/build/CMakeFiles/mesh2cad.dir
+/Users/kevinkim/Documents/thinktank/mesh2cad/build/CMakeFiles/edit_cache.dir
+/Users/kevinkim/Documents/thinktank/mesh2cad/build/CMakeFiles/rebuild_cache.dir
+/Users/kevinkim/Documents/thinktank/mesh2cad/build/CMakeFiles/mesh2cad_autogen.dir
